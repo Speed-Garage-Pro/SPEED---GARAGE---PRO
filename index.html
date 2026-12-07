@@ -1950,7 +1950,6 @@ nav a:hover::after {
     }
 }
 
-
 /* SECTION FIDÉLITÉ PREMIUM */
 .loyalty-premium {
   position: relative;
@@ -2047,11 +2046,7 @@ nav a:hover::after {
     padding: 22px 15px;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .slider-track {
-    animation: none !important;
-  }
-}
+
   </style>
 </head>
 <body>
@@ -2193,7 +2188,7 @@ nav a:hover::after {
   <img
     class="service-card-image"
     src="service-revision.jpg"
-    alt="Révision et vidange du moteur automobile"
+    alt="Contrôle et remplacement des pneus"
     loading="lazy"
   >
   <span class="service-icon"><i class="fas fa-car"></i></span>
@@ -2206,7 +2201,7 @@ nav a:hover::after {
   <img
     class="service-card-image"
     src="controle-technique-diagnostic.jpg"
-    alt="Diagnostic et contrôle technique automobile"
+    alt="Contrôle et remplacement des pneus"
     loading="lazy"
   >
   <span class="service-icon"><i class="fas fa-car"></i></span>
@@ -2219,7 +2214,7 @@ nav a:hover::after {
   <img
     class="service-card-image"
     src="service-courroie.jpg"
-    alt="Inspection de la courroie de distribution"
+    alt="Contrôle et remplacement des pneus"
     loading="lazy"
   >
   <span class="service-icon"><i class="fas fa-car"></i></span>
@@ -2232,7 +2227,7 @@ nav a:hover::after {
   <img
     class="service-card-image"
     src="service-frein.jpg"
-    alt="Contrôle et remplacement du liquide de frein"
+    alt="Contrôle et remplacement des pneus"
     loading="lazy"
   >
   <span class="service-icon"><i class="fas fa-car"></i></span>
@@ -2245,7 +2240,7 @@ nav a:hover::after {
   <img
     class="service-card-image"
     src="service-climatisation.jpg"
-    alt="Entretien et recharge de climatisation automobile"
+    alt="Contrôle et remplacement des pneus"
     loading="lazy"
   >
   <span class="service-icon"><i class="fas fa-car"></i></span>
@@ -2326,7 +2321,6 @@ nav a:hover::after {
   </div>
 </section>
 
-
 <!-- SECTION FIDÉLITÉ SPEED GARAGE PRO -->
 <section id="fidelite" class="section loyalty-premium">
 
@@ -2379,7 +2373,6 @@ nav a:hover::after {
 <!-- FIN SECTION FIDÉLITÉ -->
 
 
-
 <div id="serviceDetailModal" class="modal service-detail-modal" role="dialog" aria-modal="true" aria-labelledby="serviceDetailTitle">
   <div class="modal-box service-detail-box">
     <button class="detail-close" type="button" onclick="closeServiceDetail()" aria-label="Fermer">&times;</button>
@@ -2423,33 +2416,15 @@ nav a:hover::after {
 
   <div class="footer-container">
 
-   
-<!-- LOGO + DESCRIPTION -->
-<div class="footer-col">
-  <h3>Speed Garage PRO</h3>
-  <p>Speed Garage Pro Guinée.</p>
+    <!-- LOGO + DESCRIPTION -->
+    <div class="footer-col">
+      <h3>Speed Garage PRO</h3>
+      <p>Speed Garage Pro Guinée.</p>
 
-  <!-- Bouton WhatsApp du footer -->
-  <a
-    href="https://wa.me/224613816381?text=Bonjour%20SPEED%20GARAGE%20PRO%2C%20je%20vous%20contacte%20afin%20d%27obtenir%20des%20informations%20sur%20vos%20services%20et%20prestations.%20Pourriez-vous%20m%27apporter%20davantage%20de%20renseignements%2C%20s%27il%20vous%20pla%C3%AEt%20%3F%20Merci."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="whatsapp-btn">
-    💬 Contact WhatsApp
-  </a>
-</div>
-
-<!-- BOUTON WHATSAPP FLOTTANT -->
-<a
-  href="https://wa.me/224613816381?text=Bonjour%20SPEED%20GARAGE%20PRO%2C%20je%20vous%20contacte%20afin%20d%27obtenir%20des%20informations%20sur%20vos%20services%20et%20prestations.%20Pourriez-vous%20m%27apporter%20davantage%20de%20renseignements%2C%20s%27il%20vous%20pla%C3%AEt%20%3F%20Merci."
-  target="_blank"
-  rel="noopener noreferrer"
-  class="whatsapp-float"
-  aria-label="Contacter SPEED GARAGE PRO sur WhatsApp">
-  <i class="fab fa-whatsapp"></i>
-  WhatsApp
-</a>
-
+      <a href="https://wa.me/224613816381" target="_blank" class="whatsapp-btn">
+        💬 Contact WhatsApp
+      </a>
+    </div>
 
     <!-- SERVICES -->
     <div class="footer-col">
@@ -2496,58 +2471,127 @@ nav a:hover::after {
 <!-- WhatsApp Floating Button -->
 <a href="https://wa.me/224613816381" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contacter SPEED GARAGE PRO sur WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
 
-<!-- MODAL DEVIS -->
+
+<!-- MODAL DEVIS — VERSION VALIDÉE -->
 <div id="devisModal" class="modal">
   <div class="modal-box">
     <h3>Demande de devis</h3>
 
-    <input type="text" id="d_nom" placeholder="Nom">
-    <input type="email" id="d_email" placeholder="Email" autocomplete="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" title="Saisissez une adresse au format client@gmail.com">
-    <input type="tel" id="d_tel" placeholder="Téléphone">
+    <label for="d_nom">Nom et prénom *</label>
+    <input type="text" id="d_nom" placeholder="Ex. Mamadou Diallo"
+      autocomplete="name" minlength="5" maxlength="80" required>
 
-    <input type="text" id="d_marque" placeholder="Marque véhicule">
-    <input type="text" id="d_modele" placeholder="Modèle">
-    <input type="number" id="d_annee" placeholder="Année">
-    <input type="number" id="d_km" placeholder="Kilométrage">
+    <label for="d_email">Adresse e-mail *</label>
+    <input type="email" id="d_email" placeholder="client@gmail.com"
+      autocomplete="email" maxlength="254" required>
 
-    <textarea id="d_probleme" placeholder="Décrivez le problème..."></textarea>
+    <label for="d_tel">Téléphone WhatsApp *</label>
+    <input type="tel" id="d_tel" placeholder="+224 613 81 63 81"
+      autocomplete="tel" required>
 
-    <button onclick="sendDevis()" class="btn btn-yellow">Envoyer</button>
-    <button onclick="closeDevis()" class="btn">Annuler</button>
+    <label for="d_marque">Marque du véhicule *</label>
+    <input type="text" id="d_marque" placeholder="Toyota" maxlength="40" required>
+
+    <label for="d_modele">Modèle du véhicule *</label>
+    <input type="text" id="d_modele" placeholder="Corolla" maxlength="60" required>
+
+    <label for="d_annee">Année du véhicule *</label>
+    <input type="number" id="d_annee" placeholder="2020"
+      min="1886" required>
+
+    <label for="d_km">Kilométrage *</label>
+    <input type="number" id="d_km" placeholder="85000"
+      min="0" max="2000000" step="1" required>
+
+    <label for="d_probleme">Description du problème *</label>
+    <textarea id="d_probleme" placeholder="Décrivez le problème..."
+      minlength="5" maxlength="2000" required></textarea>
+
+    <p id="devisFeedback" role="alert" aria-live="polite"></p>
+
+    <button type="button" onclick="sendDevis()" class="btn btn-yellow">
+      Envoyer
+    </button>
+
+    <button type="button" onclick="closeDevis()" class="btn">
+      Annuler
+    </button>
   </div>
 </div>
 
-<!-- MODAL RÉSERVATION -->
+
+
+<!-- MODAL RÉSERVATION — VERSION VALIDÉE -->
 <div id="reservationModal" class="modal">
   <div class="modal-box">
     <h3>Demander un rendez-vous</h3>
+
     <p>Choisissez votre créneau souhaité. Le garage vous confirmera sa disponibilité sur WhatsApp.</p>
 
-    <input type="text" id="name" placeholder="Nom complet" autocomplete="name" required>
-    <input type="email" id="email" placeholder="Email" autocomplete="email" required pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" title="Saisissez une adresse au format client@gmail.com">
-    <input type="tel" id="phone" placeholder="Téléphone WhatsApp (+224...)" autocomplete="tel" required>
-    <input type="text" id="vehicle" placeholder="Véhicule (ex. Toyota Corolla)" maxlength="100" required>
-    <input type="date" id="date" required>
-    <select id="time" required><option value="">Choisissez d’abord une date</option></select><p id="slotsFeedback" role="status"></p>
+    <label for="name">Nom et prénom *</label>
+    <input type="text" id="name" placeholder="Mamadou Diallo"
+      autocomplete="name" minlength="5" maxlength="80" required>
 
-    <select id="service" required>
-      <option value="">Choisir service</option>
-      <option>Pneumatiques
-</option>
-      <option>Révision éco</option>
-      <option>Contrôle technique</option>
-      <option>Courroie de distribution</option>
-      <option>Liquide de frein</option>
-      <option>Recharge Climatisation</option>
-      <option>Freinage</option>
-      <option>Autre</option>
+    <label for="email">Adresse e-mail *</label>
+    <input type="email" id="email" placeholder="client@gmail.com"
+      autocomplete="email" maxlength="254" required>
+
+    <label for="phone">Téléphone WhatsApp *</label>
+    <input type="tel" id="phone" placeholder="+224 613 81 63 81"
+      autocomplete="tel" maxlength="24" required>
+
+    <label for="vehicleBrand">Marque du véhicule *</label>
+    <input type="text" id="vehicleBrand" placeholder="Toyota"
+      maxlength="40" required>
+
+    <label for="vehicleModel">Modèle du véhicule *</label>
+    <input type="text" id="vehicleModel" placeholder="Corolla"
+      maxlength="60" required>
+
+    <label for="vehicleYear">Année du véhicule *</label>
+    <input type="number" id="vehicleYear" placeholder="2020"
+      min="1886" required>
+
+    <label for="vehicleKm">Kilométrage *</label>
+    <input type="number" id="vehicleKm" placeholder="85000"
+      min="0" max="2000000" step="1" required>
+
+    <label for="date">Date souhaitée *</label>
+    <input type="date" id="date" required>
+
+    <label for="time">Heure souhaitée *</label>
+    <select id="time" required>
+      <option value="">Choisissez d'abord une date</option>
     </select>
 
-    <button id="reserveSubmit" onclick="sendReservation()" class="btn btn-red">Envoyer la demande</button>
+    <p id="slotsFeedback" role="status"></p>
+
+    <label for="service">Prestation souhaitée *</label>
+    <select id="service" required>
+      <option value="">Choisir un service</option>
+      <option value="Pneumatiques">Pneumatiques</option>
+      <option value="Révision éco">Révision éco</option>
+      <option value="Contrôle technique">Contrôle technique</option>
+      <option value="Courroie de distribution">Courroie de distribution</option>
+      <option value="Liquide de frein">Liquide de frein</option>
+      <option value="Recharge Climatisation">Recharge Climatisation</option>
+      <option value="Freinage">Freinage</option>
+      <option value="Autre">Autre</option>
+    </select>
+
+    <button id="reserveSubmit" type="button"
+      onclick="sendReservation()" class="btn btn-red">
+      Envoyer la demande
+    </button>
+
     <p id="reservationFeedback" role="status" aria-live="polite"></p>
-    <button onclick="closeReservation()" class="btn">Annuler</button>
+
+    <button type="button" onclick="closeReservation()" class="btn">
+      Annuler
+    </button>
   </div>
 </div>
+
 
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
@@ -2557,16 +2601,38 @@ nav a:hover::after {
 <script>
 /* OUVERTURE / FERMETURE DES MODALS */
 
-firebase.auth().onAuthStateChanged(async (user) => {
-  if (!user) {
-    try {
-      await firebase.auth().signInAnonymously();
-      console.log("Connexion client Firebase réussie");
-    } catch (error) {
-      console.error("Connexion anonyme Firebase impossible :", error);
-      const feedback = document.getElementById("reservationFeedback");
-      if (feedback) feedback.textContent = "Connexion au service momentanément indisponible. Réessayez dans un instant.";
-    }
+// Firebase doit être initialisé dans firebase-config.js avant ce script.
+let firebaseAuthPromise = null;
+
+async function ensureFirebaseReady() {
+  if (!window.firebase || !Array.isArray(firebase.apps) || firebase.apps.length === 0) {
+    throw new Error("FIREBASE_NOT_INITIALIZED");
+  }
+  if (!window.garageDb) {
+    throw new Error("FIRESTORE_NOT_CONFIGURED");
+  }
+  if (!firebaseAuthPromise) {
+    firebaseAuthPromise = (async () => {
+      const auth = firebase.auth();
+      if (!auth.currentUser) await auth.signInAnonymously();
+      if (!auth.currentUser) throw new Error("AUTHENTICATION_FAILED");
+      return auth.currentUser;
+    })().catch(error => {
+      firebaseAuthPromise = null;
+      throw error;
+    });
+  }
+  return firebaseAuthPromise;
+}
+
+// Prépare l'authentification dès le chargement pour éviter une course au clic.
+ensureFirebaseReady().then(() => {
+  console.info("Connexion client Firebase réussie");
+}).catch(error => {
+  console.error("Initialisation Firebase :", error);
+  const feedback = document.getElementById("reservationFeedback");
+  if (feedback) {
+    feedback.textContent = "Le service de réservation n'est pas encore configuré. Contactez le garage ou réessayez plus tard.";
   }
 });
 
@@ -2576,41 +2642,143 @@ function closeDevis() { document.getElementById('devisModal').style.display = 'n
 function openReservation() { document.getElementById('reservationModal').style.display = 'flex'; refreshSlots(); }
 function closeReservation() { document.getElementById('reservationModal').style.display = 'none'; }
 
-// Vérifie uniquement la syntaxe de l'adresse e-mail (sans envoyer de message).
-function isValidEmail(email) {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(email).trim());
+
+/* =====================================
+   VALIDATIONS SPEED GARAGE PRO
+===================================== */
+
+function isValidName(value) {
+  const name = String(value || "").trim();
+
+  // Deux parties minimum : prénom et nom
+  const parts = name.split(/\s+/);
+
+  if (parts.length < 2) return false;
+
+  return parts.every(part =>
+    /^[\p{L}]+(?:['’-][\p{L}]+)*$/u.test(part)
+  );
 }
 
-/* ENVOI DU DEVIS */
+function isValidEmail(email) {
+  const value = String(email || "").trim();
+
+  return /^[A-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Z0-9](?:[A-Z0-9-]*[A-Z0-9])?(?:\.[A-Z0-9](?:[A-Z0-9-]*[A-Z0-9])?)+$/i.test(value);
+}
+
+function isValidGuineaPhone(phone) {
+  const value = String(phone || "").replace(/[\s().-]/g, "");
+
+  // Format international +224 suivi de 9 chiffres
+  // ou format local guinéen à 9 chiffres.
+  return /^(?:\+224)?6\d{8}$/.test(value);
+}
+
+function isValidText(value, min = 2, max = 100) {
+  const text = String(value || "").trim();
+
+  return text.length >= min &&
+         text.length <= max &&
+         /[\p{L}\p{N}]/u.test(text);
+}
+
+function isValidYear(year) {
+  const value = String(year || "");
+
+  if (!/^\d{4}$/.test(value)) return false;
+
+  const number = Number(value);
+  const currentYear = new Date().getFullYear();
+
+  return number >= 1886 && number <= currentYear + 1;
+}
+
+function isValidMileage(km) {
+  const value = String(km || "");
+
+  return /^\d+$/.test(value) &&
+         Number.isSafeInteger(Number(value)) &&
+         Number(value) >= 0 &&
+         Number(value) <= 2000000;
+}
+
+function showValidationError(message, field, feedback) {
+  feedback.textContent = message;
+
+  if (field) {
+    field.focus();
+  }
+
+  return false;
+}
+
+
+
+/* =====================================
+   ENVOI DU DEVIS — VALIDATION COMPLÈTE
+===================================== */
+
 function sendDevis() {
-  const nom = d_nom.value;
-  const email = d_email.value.trim();
-  const tel = d_tel.value;
-  const marque = d_marque.value;
-  const modele = d_modele.value;
-  const annee = d_annee.value;
-  const km = d_km.value;
-  const probleme = d_probleme.value;
+  const feedback = el("devisFeedback");
 
-  if(!nom || !email || !probleme){
-    alert('Veuillez remplir les champs obligatoires');
-    return;
-  }
+  const data = {
+    nom: el("d_nom").value.trim(),
+    email: el("d_email").value.trim(),
+    tel: el("d_tel").value.trim(),
+    marque: el("d_marque").value.trim(),
+    modele: el("d_modele").value.trim(),
+    annee: el("d_annee").value.trim(),
+    km: el("d_km").value.trim(),
+    probleme: el("d_probleme").value.trim()
+  };
 
-  if (!isValidEmail(email)) {
-    alert('Veuillez saisir une adresse e-mail valide (ex. client@gmail.com).');
-    d_email.focus();
-    return;
-  }
+  feedback.textContent = "";
+
+  if (!isValidName(data.nom))
+    return showValidationError("Saisissez un nom et un prénom valides.", el("d_nom"), feedback);
+
+  if (!isValidEmail(data.email))
+    return showValidationError("Adresse e-mail invalide.", el("d_email"), feedback);
+
+  if (!isValidGuineaPhone(data.tel))
+    return showValidationError("Numéro guinéen invalide. Exemple : +224 613 81 63 81.", el("d_tel"), feedback);
+
+  if (!isValidText(data.marque, 2, 40))
+    return showValidationError("Saisissez une marque de véhicule valide.", el("d_marque"), feedback);
+
+  if (!isValidText(data.modele, 1, 60))
+    return showValidationError("Saisissez un modèle de véhicule valide.", el("d_modele"), feedback);
+
+  if (!isValidYear(data.annee))
+    return showValidationError("Année du véhicule invalide.", el("d_annee"), feedback);
+
+  if (!isValidMileage(data.km))
+    return showValidationError("Le kilométrage doit être un nombre entier entre 0 et 2 000 000.", el("d_km"), feedback);
+
+  if (data.probleme.length < 5 || data.probleme.length > 2000)
+    return showValidationError("Décrivez le problème en au moins 5 caractères.", el("d_probleme"), feedback);
 
   const message = encodeURIComponent(
-    `Demande de devis 🚗\nNom: ${nom}\nEmail: ${email}\nTel: ${tel}\nVéhicule: ${marque} ${modele} (${annee})\nKM: ${km}\nProblème: ${probleme}`
+    `DEMANDE DE DEVIS - SPEED GARAGE PRO\n\n` +
+    `Nom : ${data.nom}\n` +
+    `Email : ${data.email}\n` +
+    `Téléphone : ${data.tel}\n` +
+    `Marque : ${data.marque}\n` +
+    `Modèle : ${data.modele}\n` +
+    `Année : ${data.annee}\n` +
+    `Kilométrage : ${data.km} km\n` +
+    `Problème : ${data.probleme}`
   );
 
-  window.open(`https://wa.me/224613816381?text=${message}`, '_blank');
-  // Le client doit appuyer sur Envoyer dans WhatsApp pour transmettre le devis.
-  closeDevis();
+  window.open(
+    `https://wa.me/224613816381?text=${message}`,
+    "_blank",
+    "noopener,noreferrer"
+  );
+
+  feedback.textContent = "Votre demande est prête. Finalisez son envoi dans WhatsApp.";
 }
+
 
 /* Créneaux publics sans informations personnelles. Fuseau : Africa/Conakry (UTC). */
 const HOURS = ['08:00','09:00','10:00','11:00','12:00','13:00','14:00','15:00','16:00'];
@@ -2618,12 +2786,19 @@ const el = id => document.getElementById(id);
 const todayConakry = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Conakry',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 function validDay(date){const d=new Date(date+'T12:00:00Z');return /^\d{4}-\d{2}-\d{2}$/.test(date)&&!isNaN(d)&&d.toISOString().slice(0,10)===date&&d.getUTCDay()!==0;}
 let slotListener=null;
-function refreshSlots(){
+async function refreshSlots(){
  const date=el('date').value, select=el('time'); select.replaceChildren(new Option('Sélectionner une heure',''));
  if(slotListener){slotListener();slotListener=null;}
  if(!date||!validDay(date)||date<todayConakry()){el('slotsFeedback').textContent='Choisissez une date future du lundi au samedi.';return;}
- if(!window.garageDb){el('slotsFeedback').textContent='Configurez Firebase.';return;}
+ if(!window.garageDb){el('slotsFeedback').textContent='Service de réservation non configuré.';return;}
  el('slotsFeedback').textContent='Chargement des disponibilités…';
+ try {
+  await ensureFirebaseReady();
+ } catch(error) {
+  console.error('Préparation Firebase impossible :', error);
+  el('slotsFeedback').textContent='Connexion au service indisponible. Réessayez plus tard.';
+  return;
+ }
  slotListener=garageDb.collection('slots').where('date','==',date).onSnapshot(snap=>{
   const taken=new Set(snap.docs.filter(d=>d.data().occupied===true).map(d=>d.data().time));
   const current=select.value;select.replaceChildren(new Option('Choisir une heure',''));
@@ -2633,112 +2808,368 @@ function refreshSlots(){
  },()=>el('slotsFeedback').textContent='Impossible de charger les créneaux.');
 }
 el('date').min=todayConakry();el('date').addEventListener('change',refreshSlots);
+/* ==========================================
+   SPEED GARAGE PRO
+   FONCTION SEND RESERVATION()
+========================================== */
+
 let savingReservation = false;
 
 async function sendReservation() {
+
   if (savingReservation) return;
 
-  const el = id => document.getElementById(id);
-  const feedback = el('reservationFeedback');
+  const feedback = el("reservationFeedback");
 
-  const data = Object.fromEntries(
-    ['name', 'email', 'phone', 'vehicle', 'date', 'time', 'service']
-      .map(k => [k, el(k).value.trim()])
-  );
+  feedback.textContent = "";
 
-  if (Object.values(data).some(v => !v)) {
-    feedback.textContent = 'Remplissez tous les champs.';
-    return;
+  // ==========================================
+  // 1. RÉCUPÉRATION DES INFORMATIONS
+  // ==========================================
+
+  const data = {
+    name: el("name").value.trim(),
+    email: el("email").value.trim(),
+    phone: el("phone").value.trim(),
+    marque: el("vehicleBrand").value.trim(),
+    modele: el("vehicleModel").value.trim(),
+    annee: el("vehicleYear").value.trim(),
+    km: el("vehicleKm").value.trim(),
+    date: el("date").value,
+    time: el("time").value,
+    service: el("service").value
+  };
+
+  // ==========================================
+  // 2. VALIDATION DU NOM
+  // ==========================================
+
+  if (!isValidName(data.name)) {
+    return showValidationError(
+      "Veuillez saisir un nom et un prénom valides.",
+      el("name"),
+      feedback
+    );
   }
+
+  // ==========================================
+  // 3. VALIDATION EMAIL
+  // ==========================================
 
   if (!isValidEmail(data.email)) {
-    feedback.textContent = 'Veuillez saisir une adresse e-mail valide (ex. client@gmail.com).';
-    el('email').focus();
+    return showValidationError(
+      "Veuillez saisir une adresse e-mail valide.",
+      el("email"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 4. VALIDATION TÉLÉPHONE
+  // ==========================================
+
+  if (!isValidGuineaPhone(data.phone)) {
+    return showValidationError(
+      "Numéro guinéen invalide. Exemple : +224 613 81 63 81.",
+      el("phone"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 5. VALIDATION MARQUE
+  // ==========================================
+
+  if (!isValidText(data.marque, 2, 40)) {
+    return showValidationError(
+      "Veuillez saisir une marque valide.",
+      el("vehicleBrand"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 6. VALIDATION MODÈLE
+  // ==========================================
+
+  if (!isValidText(data.modele, 1, 60)) {
+    return showValidationError(
+      "Veuillez saisir un modèle valide.",
+      el("vehicleModel"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 7. VALIDATION ANNÉE
+  // ==========================================
+
+  if (!isValidYear(data.annee)) {
+    return showValidationError(
+      "Année du véhicule invalide.",
+      el("vehicleYear"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 8. VALIDATION KILOMÉTRAGE
+  // ==========================================
+
+  if (!isValidMileage(data.km)) {
+    return showValidationError(
+      "Kilométrage invalide. Entrez uniquement des chiffres.",
+      el("vehicleKm"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 9. VALIDATION DATE
+  // ==========================================
+
+  if (
+    !validDay(data.date) ||
+    data.date < todayConakry()
+  ) {
+    return showValidationError(
+      "Choisissez une date valide, du lundi au samedi.",
+      el("date"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 10. VALIDATION HEURE
+  // ==========================================
+
+  const validTime =
+    /^([01]\d|1[0-6]):00$/.test(data.time) &&
+    HOURS.includes(data.time);
+
+  if (!validTime) {
+    return showValidationError(
+      "Choisissez un créneau futur autorisé entre 08 h et 16 h.",
+      el("time"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 11. VALIDATION SERVICE
+  // ==========================================
+
+  const allowedServices = [
+    "Pneumatiques",
+    "Révision éco",
+    "Contrôle technique",
+    "Courroie de distribution",
+    "Liquide de frein",
+    "Recharge Climatisation",
+    "Freinage",
+    "Autre"
+  ];
+
+  if (!allowedServices.includes(data.service)) {
+    return showValidationError(
+      "Veuillez sélectionner une prestation valide.",
+      el("service"),
+      feedback
+    );
+  }
+
+  // ==========================================
+  // 12. VÉRIFICATION FIREBASE
+  // ==========================================
+
+  let authenticatedUser;
+  try {
+    authenticatedUser = await ensureFirebaseReady();
+  } catch (error) {
+    console.error("Firebase indisponible :", error);
+    feedback.textContent =
+      "Le service de réservation est indisponible. Vérifiez la configuration Firebase puis réessayez.";
     return;
   }
 
-  if (!validDay(data.date) || data.date < todayConakry()
-      || !HOURS.includes(data.time)
-      || new Date(data.date + 'T' + data.time + ':00Z') <= new Date()) {
-    feedback.textContent = 'Choisissez un créneau futur valide.';
-    return;
-  }
+  const uid = authenticatedUser.uid;
 
-  if (!firebase.auth().currentUser) {
-    feedback.textContent = 'Connexion en cours. Réessayez.';
-    return;
-  }
+  // ==========================================
+  // 13. CRÉATION DES RÉFÉRENCES
+  // ==========================================
 
-  const uid = firebase.auth().currentUser.uid;
+  const slotId =
+    data.date + "_" + data.time.replace(":", "-");
 
-  // Identifiant permanent du créneau
-  const slotId = data.date + '_' + data.time.replace(':', '-');
+  const reservationRef =
+    garageDb.collection("reservations").doc();
 
-  // Identifiant unique de cette réservation
-  const reservationRef = garageDb.collection('reservations').doc();
+  const slotRef =
+    garageDb.collection("slots").doc(slotId);
 
-  const slotRef = garageDb.collection('slots').doc(slotId);
+  // ==========================================
+  // 14. DONNÉES DE RÉSERVATION
+  // ==========================================
 
   const reservation = {
     ...data,
-    uid,
-    slotId,
-    status: 'en_attente',
-    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+
+    vehicle: data.marque + " " + data.modele,
+
+    uid: uid,
+
+    slotId: slotId,
+
+    reservationId: reservationRef.id,
+
+    status: "en_attente",
+
+    createdAt:
+      firebase.firestore.FieldValue.serverTimestamp()
   };
+
+  // ==========================================
+  // 15. DONNÉES DU CRÉNEAU
+  // ==========================================
 
   const slot = {
     date: data.date,
+
     time: data.time,
+
     occupied: true,
-    uid,
+
+    uid: uid,
+
     reservationId: reservationRef.id,
-    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+
+    createdAt:
+      firebase.firestore.FieldValue.serverTimestamp()
   };
 
+  // ==========================================
+  // 16. ACTIVATION DU CHARGEMENT
+  // ==========================================
+
   savingReservation = true;
-  el('reserveSubmit').disabled = true;
-  feedback.textContent = 'Enregistrement en cours...';
+
+  if (el("reserveSubmit")) el("reserveSubmit").disabled = true;
+
+  feedback.textContent =
+    "Vérification et enregistrement en cours...";
+
+  // ==========================================
+  // 17. TRANSACTION FIREBASE
+  // ==========================================
 
   try {
+
     await garageDb.runTransaction(async transaction => {
 
-  const slotSnapshot = await transaction.get(slotRef);
+      const slotSnapshot =
+        await transaction.get(slotRef);
 
-  // Un document de créneau peut rester présent après un refus.
-  // Seul un créneau explicitement occupé doit bloquer une nouvelle demande.
-  if (slotSnapshot.exists && slotSnapshot.data().occupied === true) {
-    throw new Error('Ce créneau est déjà réservé.');
-  }
+      // Empêcher les doubles réservations
+      // Un document de créneau existant n'est jamais écrasé côté client.
+      if (slotSnapshot.exists) {
+        throw new Error("SLOT_ALREADY_BOOKED");
+      }
 
-  // Enregistrer le créneau et la réservation ensemble
-  transaction.set(slotRef, slot);
-  transaction.set(reservationRef, reservation);
+      // Vérification complémentaire
+      if (
+        !validDay(data.date) ||
+        data.date < todayConakry() ||
+        !HOURS.includes(data.time) ||
+        (data.date === todayConakry() && (data.date + "T" + data.time + ":00Z") <= new Date().toISOString())
+      ) {
+        throw new Error("INVALID_SLOT");
+      }
 
-});
+      // Enregistrement atomique
+      transaction.set(slotRef, slot);
+
+      transaction.set(
+        reservationRef,
+        reservation
+      );
+
+    });
+
+    // ==========================================
+    // 18. SUCCÈS
+    // ==========================================
 
     feedback.textContent =
-      'Votre demande est enregistrée ! Référence : ' +
-      reservationRef.id +
-      '. Le garage doit encore la confirmer.';
+      "Votre demande a été enregistrée avec succès ! " +
+      "Référence : " + reservationRef.id +
+      ". Votre rendez-vous reste en attente de confirmation du garage.";
 
-    el('time').value = '';
+    // Réinitialisation du créneau
+    el("time").value = "";
+
+    // Actualisation des disponibilités
     refreshSlots();
 
   } catch (error) {
-    console.error('Erreur réservation :', error);
 
-    feedback.textContent = error.message === 'Ce créneau est déjà réservé.'
-      ? 'Désolé, ce créneau vient d’être réservé. Choisissez une autre heure.'
-      : 'Impossible de réserver. Vérifiez vos informations et les autorisations Firebase, puis réessayez.';
+  console.error("ERREUR FIREBASE - RÉSERVATION :", {
+    code: error.code,
+    message: error.message,
+    details: error
+  });
 
-    refreshSlots();
+    // ==========================================
+    // 19. GESTION DES ERREURS
+    // ==========================================
 
-  } finally {
-    savingReservation = false;
-    el('reserveSubmit').disabled = false;
+    if (error.message === "SLOT_ALREADY_BOOKED") {
+
+    feedback.textContent =
+      "Ce créneau vient d'être réservé. Choisissez une autre heure.";
+
+  } else if (error.message === "INVALID_SLOT") {
+
+    feedback.textContent =
+      "La date ou l'heure choisie n'est plus valide.";
+
+  } else if (error.code === "permission-denied") {
+
+    feedback.textContent =
+      "Accès refusé par Firebase. Vérifiez les règles de sécurité Firestore.";
+
+  } else if (error.code === "auth/operation-not-allowed") {
+
+    feedback.textContent =
+      "L'authentification anonyme n'est pas activée dans Firebase.";
+
+  } else if (error.code === "unavailable") {
+
+    feedback.textContent =
+      "Firebase est momentanément inaccessible. Réessayez.";
+
+  } else {
+
+    feedback.textContent =
+      "Erreur d'enregistrement : " +
+      (error.code || error.message || "Erreur inconnue");
   }
+
+  refreshSlots();
 }
+finally {
+
+    // ==========================================
+    // 20. RÉACTIVATION DU BOUTON
+    // ==========================================
+
+    savingReservation = false;
+
+    if (el("reserveSubmit")) el("reserveSubmit").disabled = false;
+
+  }
+
+}
+
 
 
 
